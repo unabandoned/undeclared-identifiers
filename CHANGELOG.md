@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.1.11](https://github.com/unabandoned/undeclared-identifiers/compare/undeclared-identifiers-v1.1.10...undeclared-identifiers-v1.1.11) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update dependency acorn to v8.19.2 ([#38](https://github.com/unabandoned/undeclared-identifiers/issues/38)) ([cfebe5a](https://github.com/unabandoned/undeclared-identifiers/commit/cfebe5acaf1a395756711b6048d75f557762df45))
+
 ## [1.1.10](https://github.com/unabandoned/undeclared-identifiers/compare/undeclared-identifiers-v1.1.9...undeclared-identifiers-v1.1.10) (2026-10-08)
 
 
