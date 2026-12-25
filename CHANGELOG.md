@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.1.12](https://github.com/unabandoned/undeclared-identifiers/compare/undeclared-identifiers-v1.1.11...undeclared-identifiers-v1.1.12) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#44](https://github.com/unabandoned/undeclared-identifiers/issues/44)) ([9d14602](https://github.com/unabandoned/undeclared-identifiers/commit/9d14602c82341962f62bc733ba048315342fc376))
+
 ## [1.1.11](https://github.com/unabandoned/undeclared-identifiers/compare/undeclared-identifiers-v1.1.10...undeclared-identifiers-v1.1.11) (2026-12-25)
 
 
