@@ -12,8 +12,8 @@
     "url": "https://github.com/unabandoned/undeclared-identifiers/issues"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4"
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0"
   },
   "homepage": "https://github.com/unabandoned/undeclared-identifiers#readme",
   "keywords": [
